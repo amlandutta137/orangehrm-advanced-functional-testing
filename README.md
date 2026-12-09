@@ -1,23 +1,26 @@
 # Advanced Functional Testing of an HR Management System – OrangeHRM
 
 ## Project Overview
+
 This project focuses on manual functional testing of the **PIM (Personnel Information Management)** module of the OrangeHRM Demo application.
 
-The objective was to verify employee management functionalities, identify unexpected behaviour, and document actual test results.
+The objective was to understand application requirements, design test scenarios and test cases, execute functional tests, verify application behaviour, and document the test results.
 
 **Application Under Test:** [OrangeHRM Demo](https://opensource-demo.orangehrmlive.com/web/index.php/auth/login)
 
 ## Project Objectives
+
 - Understand application requirements and functionalities.
+- Prepare requirements documentation.
 - Create test scenarios and detailed test cases.
 - Execute manual functional tests.
 - Verify positive and negative test scenarios.
-- Document actual results and test execution status.
-- Manage testing activities using Jira.
+- Record actual results and test execution status.
+- Manage and track QA activities using Jira.
 
 ## Testing Scope
 
-The following functionalities were tested:
+The following PIM functionalities were covered:
 
 | Test Case ID | Test Scenario | Status |
 |---|---|---|
@@ -30,6 +33,7 @@ The following functionalities were tested:
 | TC-007 | Employee list pagination | Pass |
 
 ## Testing Types
+
 - Functional Testing
 - Positive Testing
 - Negative Testing
@@ -38,9 +42,28 @@ The following functionalities were tested:
 
 ## Tools & Technologies Used
 
-- **OrangeHRM Demo:** Application Under Test.
-- **Google Sheets:** Requirement documentation, test scenarios, test cases, test data, actual results, and execution summary.
-- **[Jira](https://www.atlassian.com/software/jira):** QA task management, issue tracking, and workflow management. Created a team-managed Kanban project and tracked testing tasks through To Do, In Progress, and Done statuses.
+- **OrangeHRM Demo:** Application Under Test (AUT).
+- **Google Sheets:** Used for requirements documentation, test scenarios, test cases, test data, actual results, and test execution summary.
+- **Jira:** Used for QA task management, issue tracking, and monitoring testing progress through a Kanban workflow.
+
+## Jira Project & Task Management
+
+A dedicated Jira project was created to manage and track QA testing activities.
+
+**Jira Project:** OrangeHRM QA Testing Project
+
+**[View Jira Project Board](https://duttaamlan137-1796740908665.atlassian.net/jira/software/projects/ORANGEQA/boards/3?filter=&groupBy=none)**
+
+### Jira Activities Performed
+
+- Created a Team-managed Kanban project.
+- Created individual QA Tasks for test execution activities.
+- Added test case details, test steps, expected results, and actual results to task descriptions.
+- Tracked task progress using the following workflow:
+  - To Do
+  - In Progress
+  - Done
+- Updated task statuses after completing the corresponding manual tests.
 
 ## Test Execution Summary
 
@@ -54,21 +77,24 @@ The following functionalities were tested:
 | Pass Percentage | 100% |
 
 ## Project Deliverables
+
 - Project Overview
 - Requirements Documentation
 - Test Scenarios
 - Detailed Test Cases
 - Test Execution Results
 - Test Execution Summary
-- Jira Task Management
+- Jira QA Task Management
 
 ## Key Learning Outcomes
-- Understanding the manual software testing process.
+
+- Understanding the manual software testing lifecycle.
 - Writing requirements, test scenarios, and test cases.
-- Executing positive and negative test cases.
-- Recording actual results and identifying test outcomes.
-- Using Jira for QA task tracking and workflow management.
+- Performing positive and negative testing.
+- Executing test cases and documenting actual results.
+- Understanding test validation and execution status.
+- Using Jira for QA task tracking and Kanban workflow management.
 
 ## Disclaimer
-This project was performed on the publicly available OrangeHRM Demo application for learning and portfolio purposes.
 
+This project was performed on the publicly available OrangeHRM Demo application for learning and portfolio purposes.
